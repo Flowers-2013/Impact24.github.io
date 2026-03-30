@@ -1,0 +1,71 @@
+[
+  {
+    "id": 1,
+    "title": "Casa de Cultură a Studenților Suceava anunță programul evenimentelor culturale din luna martie 2026",
+    "category": "educatie",
+    "categoryLabel": "Educație",
+    "date": "23 Feb 2026",
+    "author": "Impact24",
+    "image": "assets/images/articles/a1.jpg",
+    "videoUrl": "",
+    "content": [
+      "În luna martie a.c., Casa de Cultură a Studenților din cadrul Universității „Ștefan cel Mare” din Suceava organizează o serie de evenimente culturale dedicate comunității academice și publicului sucevean, care include concerte, spectacole de teatru pentru toate vârstele și producții ale teatrului studențesc..",
+      "Manifestările se vor desfășura în Auditoriumul „Joseph Schmidt”, spațiu consacrat al vieții culturale universitare, și vor reuni artiști profesioniști, cadre didactice și studenți."
+    ],
+    "sections": [
+      {
+        "heading": "Ce se modifică",
+        "paragraphs": [
+          "În programul lunii se regăsesc și producții ale Teatrului Studențesc Fabulinus. Pe 21 martie, de la ora 19:00, este programat spectacolul „Cosmic”, realizat pe baza unor texte poetice contemporane, într-un format scenic care îmbină teatrul cu proiecțiile vizuale și muzica.",
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "USV lansează masteratul internațional Studii în domeniul incluziunii educaţionale şi sociale, dezvoltat în cadrul Alianței universitare europene NEOLAiA",
+    "category": "economie",
+    "categoryLabel": "Economie",
+    "date": "22 Feb 2026",
+    "author": "Impact24",
+    "image": "assets/images/articles/a2.jpg",
+    "videoUrl": "",
+    "content": [
+      "Universitatea „Ștefan cel Mare” din Suceava (USV) anunță lansarea programului internațional de masterat Studii în domeniul incluziunii educaționale şi sociale (Inclusion Studies), dezvoltat împreună cu Universitatea din Ostrava (Cehia) și Universitatea din Bielefeld (Germania), în cadrul Alianței universitare europene NEOLAiA..",
+      "Masteratul internațional Studii în domeniul incluziunii educaţionale şi sociale aduce împreună perspective contemporane asupra incluziunii și o colaborare academică europeană solidă, valorificând expertiza specialiștilor din universitățile partenere."
+    ],
+    "sections": [
+      {
+        "heading": "Despre Neolaia",
+        "paragraphs": [
+          "Alianța NEOLAiA reunește nouă universități tinere și dinamice din Europa, cu obiectivul de a transforma regiunile prin educație, cercetare și impact societal, promovând totodată transformarea digitală, incluziunea și diversitatea, precum și mobilitatea extinsă. ",
+          "Yay"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "BNR: rata anuală a inflației va scădea abrupt în trimestrul III 2026",
+    "category": "politica",
+    "categoryLabel": "Politică",
+    "date": "21 Feb 2026",
+    "author": "Impact24",
+    "image": "assets/images/articles/a3.jpg",
+    "videoUrl": "",
+    "content": [
+      "Rata anuală a inflației va înregistra o corecție descendentă abruptă în trimestrul III al anului 2026, potrivit evaluării prezentate de Banca Națională a României (BNR) marți, 17 februarie. Ulterior, inflația va continua să scadă gradual, urmând ca de la mijlocul semestrului I 2027 să revină în interiorul intervalului-țintă stabilit de banca centrală.",
+      ""
+    ],
+    "sections": [
+      {
+        "heading": "Reacții",
+        "paragraphs": [
+          "Aceste elemente se suprapun efectelor directe generate în trimestrul III 2025 de expirarea schemei de plafonare a prețului la energia electrică și de majorarea cotelor de TVA și a accizelor.",
+          ""
+        ]
+      }
+    ]
+  }
+]

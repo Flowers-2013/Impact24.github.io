@@ -1,0 +1,9 @@
+[
+  { "id": "educatie", "label": "Educație" },
+  { "id": "politica", "label": "Politică" },
+  { "id": "economie", "label": "Economie" },
+  { "id": "bac", "label": "Bac" },
+  { "id": "cultura", "label": "Cultură" },
+  { "id": "recenzii", "label": "Recenzii" },
+  { "id": "magazin", "label": "Magazin" }
+]
